@@ -1,0 +1,4 @@
+# датасеты и записи не публикуются (CIFAR-10, Penn-Fudan, видео OpenCV, скан RealSense)
+data/
+__pycache__/
+*.pyc
